@@ -1,4 +1,10 @@
+**Русский** | [English](docs/README.en.md) | [Қазақша](docs/README.kk.md) | [Español](docs/README.es.md)
+
 # Living World
+
+![Paper 1.21.11](https://img.shields.io/badge/Paper-1.21.11-blue)
+![Java 21](https://img.shields.io/badge/Java-21-orange)
+![License: MIT](https://img.shields.io/badge/License-MIT-green)
 
 Живой, развивающийся мир для **Svekla SMP**: региональная экология, развитие и упадок поселений,
 абстрактная симуляция дикой природы, региональное влияние и летопись мира.
@@ -232,4 +238,7 @@ api.regionAt(location).ifPresent(view -> view.stability());
 
 ---
 
-Автор: Fokend
+## Лицензия и автор
+
+Распространяется под лицензией [MIT](LICENSE).  
+Автор: **Fokend**.
