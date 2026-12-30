@@ -4,7 +4,7 @@
 
 ![Paper 1.21.11](https://img.shields.io/badge/Paper-1.21.11-blue)
 ![Java 21](https://img.shields.io/badge/Java-21-orange)
-![License: MIT](https://img.shields.io/badge/License-MIT-green)
+![All Rights Reserved](https://img.shields.io/badge/License-All%20Rights%20Reserved-red)
 
 **Svekla SMP** серверіне арналған тірі, дамитын әлем симуляциясы: аймақтық экология, елді мекендердің өсуі мен бос қалуы, жабайы табиғат симуляциясы, аймақтық ықпал және әлем шежіресі.
 
@@ -87,5 +87,6 @@
 
 ## Лицензия және автор
 
-[MIT лицензиясы](../LICENSE) бойынша таратылады.  
+© 2026 **Fokend**. [Барлық құқықтар қорғалған](../LICENSE).  
+Плагинді пайдалану, көшіру, өзгерту және тарату үшін автордың жазбаша рұқсаты қажет. Басқа атпен тарату сотқа шағымдануға әкеледі.  
 Автор: **Fokend**.

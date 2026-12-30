@@ -4,7 +4,7 @@
 
 ![Paper 1.21.11](https://img.shields.io/badge/Paper-1.21.11-blue)
 ![Java 21](https://img.shields.io/badge/Java-21-orange)
-![License: MIT](https://img.shields.io/badge/License-MIT-green)
+![All Rights Reserved](https://img.shields.io/badge/License-All%20Rights%20Reserved-red)
 
 Sistema persistente de simulación del mundo para **Svekla SMP**: ecología regional, crecimiento y abandono de asentamientos, simulación abstracta de fauna, influencia de grupos y crónica histórica del mundo.
 
@@ -87,5 +87,6 @@ Cuenta con **46 pruebas unitarias** (`./gradlew test`) y validación en servidor
 
 ## Licencia y autor
 
-Distribuido bajo la licencia [MIT](../LICENSE).  
+© 2026 **Fokend**. [Todos los derechos reservados](../LICENSE).  
+El uso, la copia, la modificación y la distribución requieren permiso escrito del autor. La distribución con otro nombre dará lugar a acciones legales.  
 Autor: **Fokend**.

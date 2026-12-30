@@ -1,21 +1,36 @@
-MIT License
+Living World
+Copyright (c) 2026 Fokend. All Rights Reserved.
 
-Copyright (c) 2026 Fokend
+RU
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Все права на Living World (исходный код, собранные файлы и документацию)
+принадлежат Fokend. Без письменного разрешения автора запрещено:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. использовать плагин на своих серверах и в своих проектах;
+2. копировать, распространять, публиковать и продавать его целиком или частями;
+3. изменять его и создавать на его основе другие плагины;
+4. распространять его под другим именем, удалять или менять сведения об авторе.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Просматривать код и делать форк средствами GitHub можно в пределах условий
+использования GitHub. Других прав это не даёт.
+
+Нарушение влечёт ответственность по закону, включая жалобу на удаление (DMCA)
+и судебный иск.
+
+EN
+
+All rights to Living World (source code, binaries and documentation) belong to
+Fokend. Without prior written permission from the author you may not use, copy,
+modify, publish, distribute, sell or create derivative works of it, in whole or
+in part, distribute it under another name, or remove or alter author credits.
+
+Viewing the code and forking it through GitHub is allowed only as provided by
+the GitHub Terms of Service and grants no other rights.
+
+Violations may lead to a DMCA takedown request and legal action.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE AUTHOR IS
+NOT LIABLE FOR ANY DAMAGE ARISING FROM ITS USE.
+
+Versions published before 31 December 2026 were released under the MIT License
+and remain available under its terms. This license applies to later versions.

@@ -4,7 +4,7 @@
 
 ![Paper 1.21.11](https://img.shields.io/badge/Paper-1.21.11-blue)
 ![Java 21](https://img.shields.io/badge/Java-21-orange)
-![License: MIT](https://img.shields.io/badge/License-MIT-green)
+![All Rights Reserved](https://img.shields.io/badge/License-All%20Rights%20Reserved-red)
 
 A persistent, evolving world simulation plugin for **Svekla SMP**: regional ecology, settlement growth and abandonment, abstract wildlife simulation, group influence, and a world chronicle.
 
@@ -88,5 +88,6 @@ Includes **46 unit tests** (`./gradlew test`) covering simulation math, SQLite p
 
 ## License & Author
 
-Licensed under the [MIT License](../LICENSE).  
+© 2026 **Fokend**. [All Rights Reserved](../LICENSE).  
+Use, copying, modification and distribution require written permission from the author. Distribution under another name will lead to legal action.  
 Author: **Fokend**.
