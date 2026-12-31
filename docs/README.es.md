@@ -11,7 +11,7 @@ Sistema persistente de simulación del mundo para **Svekla SMP**: ecología regi
 - **Plataforma:** Paper `1.21.11` (`api-version: 1.21`), Java 21
 - **Compilación:** Gradle wrapper (`./gradlew build`)
 - **Almacenamiento:** SQLite (modo WAL); el controlador JDBC lo descarga Paper mediante `libraries` en `plugin.yml`
-- **Versión compilada:** [`releases/LivingWorld-1.0.0.jar`](../releases/LivingWorld-1.0.0.jar)
+- **Versión compilada:** [GitHub Releases](https://github.com/Fokend/Living-World/releases/latest)
 
 ---
 

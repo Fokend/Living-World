@@ -11,7 +11,7 @@
 - **Платформа:** Paper `1.21.11` (`api-version: 1.21`), Java 21
 - **Жинау:** Gradle wrapper (`./gradlew build`)
 - **Дерекқор:** SQLite (WAL); драйверді Paper `plugin.yml` ішіндегі `libraries` арқылы өзі жүктейді
-- **Дайын плагин:** [`releases/LivingWorld-1.0.0.jar`](../releases/LivingWorld-1.0.0.jar)
+- **Дайын плагин:** [GitHub Releases](https://github.com/Fokend/Living-World/releases/latest)
 
 ---
 

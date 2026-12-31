@@ -11,7 +11,7 @@ A persistent, evolving world simulation plugin for **Svekla SMP**: regional ecol
 - **Platform:** Paper `1.21.11` (`api-version: 1.21`), Java 21
 - **Build:** Gradle wrapper (`./gradlew build`)
 - **Storage:** SQLite (WAL mode); JDBC driver loaded by Paper via `libraries` in `plugin.yml`
-- **Release JAR:** [`releases/LivingWorld-1.0.0.jar`](../releases/LivingWorld-1.0.0.jar)
+- **Release JAR:** [GitHub Releases](https://github.com/Fokend/Living-World/releases/latest)
 
 ---
 

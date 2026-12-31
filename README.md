@@ -12,7 +12,7 @@
 * **Платформа:** Paper `1.21.11` (`api-version: 1.21`), Java 21
 * **Сборка:** Gradle (wrapper в репозитории), `./gradlew build`
 * **Хранилище:** SQLite (WAL); драйвер подгружается самим Paper через `libraries` в `plugin.yml`
-* **Готовый плагин:** [`releases/LivingWorld-1.0.0.jar`](releases/LivingWorld-1.0.0.jar)
+* **Готовый плагин:** [GitHub Releases](https://github.com/Fokend/Living-World/releases/latest)
 
 ---
 
